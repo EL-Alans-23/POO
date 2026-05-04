@@ -23,11 +23,11 @@ class Juego:
                 jugador.curarse()
 
             if not enemigo.esta_vivo():
-                print("Ganó " + jugador.get_nombre())
+                Consola.gano_jugador(enemigo)
                 break
 
             enemigo.decidir_accion(jugador)
 
             if not jugador.esta_vivo():
-                print("Ganó " + enemigo.get_nombre())
+                Consola.gano_enemigo(jugador)
                 break
